@@ -10,6 +10,8 @@
 <script>window.BB_BASE = '../';</script>
 <style>
   .logo-section { margin-bottom:44px; }
+  html:not([data-region="vl"]) [data-logo-region="vl"],
+  html[data-region="vl"] [data-logo-region="nl"] { display:none; }
   .logo-section h2 { font-family:var(--font-display); text-transform:uppercase; letter-spacing:-.01em; font-size:clamp(22px,3vw,30px); margin:0 0 4px; color:var(--fg); }
   .logo-section .ls-sub { color:var(--fg-mute); font-size:14px; margin:0 0 18px; }
   .logo-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(238px,1fr)); gap:16px; }
@@ -137,15 +139,15 @@
     </div>
   </header>
 
-  <section class="logo-section" data-region-lock>
+  <section class="logo-section" data-region-lock data-logo-region="nl">
     <h2>Nederland</h2>
     <p class="ls-sub">Kies een kleurcombinatie en download als SVG, PNG of JPG.</p>
     <div class="logo-grid" id="nl-grid"></div>
   </section>
 
-  <section class="logo-section" data-region-lock>
+  <section class="logo-section" data-region-lock data-logo-region="vl">
     <h2>Vlaanderen</h2>
-    <p class="ls-sub">De Vlaamse variant. Zelfde bouw, ander woordmerk. Niet door elkaar gebruiken met de Nederlandse set.</p>
+    <p class="ls-sub">Kies een kleurcombinatie en download als SVG, PNG of JPG.</p>
     <div class="logo-grid" id="vl-grid"></div>
   </section>
 
