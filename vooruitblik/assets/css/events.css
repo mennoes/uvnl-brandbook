@@ -1,0 +1,24 @@
+.events { padding-block:32px; scroll-margin-top:155px; color:var(--green) }
+.events h2 { font:700 clamp(38px,5vw,68px)/1 var(--font-display); text-transform:uppercase; margin:0 0 12px }
+.ev-links { display:flex; flex-wrap:wrap; gap:10px 24px; margin:16px 0 24px }
+.ev-row { border-top:1px solid #004b3633 }
+.ev-row summary { display:grid; grid-template-columns:clamp(170px,20vw,245px) 1fr 40px; align-items:center; gap:24px; padding:16px 0; cursor:pointer; list-style:none }
+.ev-row summary::-webkit-details-marker { display:none }
+.ev-row summary::after { content:'+'; border-radius:50%; background:var(--purple); font:normal 28px/40px var(--font-sans); text-align:center }
+.ev-row[open] summary::after { content:'−' }
+.ev-row summary:hover::after,.ev-row summary:focus-visible::after { background:var(--yellow) }
+.events img { display:block; width:100%; height:auto; border-radius:var(--r-s) }
+.ev-row summary span { display:block; font-size:15px; line-height:1.45 }
+.ev-row summary b { color:var(--green-bright) }
+.ev-row summary strong { display:block; font-size:clamp(21px,2.1vw,30px); line-height:1.12; margin:5px 0 8px }
+.ev-copy { max-width:76ch; margin:0 auto 24px; line-height:1.55 }
+.ev-copy p { margin-bottom:16px }
+.ev-copy ul { padding-left:20px }
+.ev-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr)); gap:24px; margin-top:24px }
+.events h3 { font:700 21px/1.2 var(--font-sans); margin:14px 0 6px }
+@media(max-width:680px){
+ .ev-row summary { grid-template-columns:1fr 40px; gap:12px }
+ .ev-row summary img { grid-column:1/-1 }
+ .ev-row summary::after { align-self:start }
+ .ev-row summary span { font-size:14px }
+}
