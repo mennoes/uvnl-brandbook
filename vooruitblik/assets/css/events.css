@@ -22,3 +22,4 @@
  .ev-row summary::after { align-self:start }
  .ev-row summary span { font-size:14px }
 }
+@media(max-width:900px){ .library-header .subnav { flex-wrap:wrap } }
